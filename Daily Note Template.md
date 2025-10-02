@@ -54,7 +54,6 @@ crisis_skills_used: []
 ---
 ### PLEASE:
 
-**Physical body:**
 **Eating:**
 Breakfast: 
 Lunch: 
@@ -146,7 +145,7 @@ Drinks:
 	- [ ] Retinoid 2% (every two nights)
 	- [ ] Eye serum
 	- [ ] Moisturizer
-	- [ ] Aquaphor lip barrier
+	- [ ] Petrolatum lip barrier
 - [ ] Wash feet
 - [ ] Moisturize
 	- [ ] Hands
